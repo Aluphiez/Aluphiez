@@ -51,6 +51,10 @@
 <br>
 <img src="assets/awards.svg" alt="Penghargaan dan Sertifikasi" width="100%">
 
+<br><br>
+
+<img src="assets/pacman.svg" alt="Mini game Pac-Man" width="100%">
+
 <br>
 
 <img src="assets/divider.svg" alt="" width="100%">
