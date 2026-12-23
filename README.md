@@ -24,6 +24,20 @@
 
 <br><br>
 
+<img src="assets/sec-gallery.svg" alt="Galeri Desain" width="100%">
+<br>
+<a href="https://portaluphie.netlify.app/"><img src="https://portaluphie.netlify.app/Poster%20Film%20Design/PFilm16.webp" alt="Dr. Doom: Absolute" width="32%"></a>
+<a href="https://portaluphie.netlify.app/"><img src="https://portaluphie.netlify.app/Poster%20Film%20Design/PFilm12.webp" alt="Deadpool: The Last Joke" width="32%"></a>
+<a href="https://portaluphie.netlify.app/"><img src="https://portaluphie.netlify.app/Poster%20Film%20Design/PFilm10.webp" alt="John Wick 3" width="32%"></a>
+<br>
+<a href="https://portaluphie.netlify.app/"><img src="https://portaluphie.netlify.app/Banner%20Design/Banner24.webp" alt="Facebook Banner" width="49%"></a>
+<a href="https://portaluphie.netlify.app/"><img src="https://portaluphie.netlify.app/Banner%20Design/Banner30.webp" alt="Sidang Paripurna KSM DYCRES 2026" width="49%"></a>
+<br>
+<br>
+<a href="https://portaluphie.netlify.app/"><img src="assets/btn-gallery.svg" alt="Lihat semua karya" height="54"></a>
+
+<br><br>
+
 <img src="assets/sec-projects.svg" alt="Proyek Pilihan" width="100%">
 <br>
 <a href="https://nathanpramoedya.itch.io/lika-liku-ngampus/"><img src="assets/proj-1.svg" alt="Lika - Liku Ngampus" width="49%"></a>
